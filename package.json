@@ -1,0 +1,36 @@
+{
+  "name": "ktx2-compress",
+  "version": "1.0.0",
+  "description": "Compress PNG/JPG textures to KTX2 (Basis Universal) from the command line.",
+  "type": "module",
+  "bin": {
+    "compressx": "bin/compressx.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "ktx2",
+    "basis",
+    "texture",
+    "compression",
+    "toktx",
+    "gltf",
+    "webgl",
+    "three.js"
+  ],
+  "license": "MIT",
+  "author": "Jocelyn Marcilloux",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "scripts": {
+    "start": "node bin/compressx.js",
+    "help": "node bin/compressx.js --help"
+  }
+}
